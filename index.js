@@ -4,10 +4,10 @@ const bodyParser = require("body-parser");
 const app = express();
 app.use(bodyParser.json());
 
-const FULL_NAME = "john_doe";
-const DOB = "17091999";
-const EMAIL = "john@xyz.com";
-const ROLL_NUMBER = "ABCD123";
+const FULL_NAME = "amaresh_biswal";
+const DOB = "07072003";
+const EMAIL = "amaresh.biswal2022@vitstudent.ac.in";
+const ROLL_NUMBER = "22BPS1051";
 
 function processData(data) {
   let odd_numbers = [];
