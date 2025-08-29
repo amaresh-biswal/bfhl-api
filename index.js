@@ -3,6 +3,7 @@ const bodyParser = require("body-parser");
 
 const app = express();
 app.use(bodyParser.json());
+
 const FULL_NAME = "john_doe";
 const DOB = "17091999";
 const EMAIL = "john@xyz.com";
@@ -69,7 +70,4 @@ app.post("/bfhl", (req, res) => {
   }
 });
 
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-  console.log(`Server running on port ${PORT}`);
-});
+module.exports = app;
